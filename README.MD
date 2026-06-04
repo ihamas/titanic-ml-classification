@@ -91,4 +91,4 @@ This project demonstrates how to build a production-style ML pipeline using Scik
 👤 Author
 
 Hamas Ahmed
-Aspiring AI Engineer | Machine Learning Enthusiast
+AI Engineer
